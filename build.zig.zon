@@ -1,0 +1,16 @@
+.{
+    .name = .ffi,
+    .version = "3.4.5",
+    .dependencies = .{
+        .ffi = .{
+            .url = "https://github.com/libffi/libffi/archive/refs/tags/v3.4.5.tar.gz",
+            .hash = "N-V-__8AAGv6KwAzfwsQ8LB7fYQ1obbXYHxO0CQ_DXUHXWwM",
+        },
+    },
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+		"build.zig",
+		"build.zig.zon",
+	},
+    .fingerprint = 0xb4d27b5dfca485fe,
+}
